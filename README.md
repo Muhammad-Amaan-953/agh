@@ -1,2 +1,1 @@
-# agh
-gym management system
+
